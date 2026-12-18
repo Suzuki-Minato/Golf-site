@@ -4,6 +4,10 @@ Family Gold is a creative and interactive website designed using HTML, CSS, and 
 
 ## Preview
 
+
+
+
+
 ![Screenshot 2024-11-06 130629](https://github.com/user-attachments/assets/7b45c6ea-c48b-482c-8214-4c4651240e61)
 ![Screenshot 2024-11-06 130646](https://github.com/user-attachments/assets/e88df281-a5f0-475e-8c43-2b5bb381cd9c)
 
