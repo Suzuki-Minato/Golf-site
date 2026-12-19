@@ -1,6 +1,6 @@
 # Family Gold Website
 
-Family Gold is a creative and interactive website designed using HTML, CSS, and JavaScript. It features stunning animations powered by GSAP (GreenSock Animation Platform) to bring life to the navbar, body, and various other elements on the page. The site showcases a gold-themed design that is both visually captivating and functional.
+Family Gold is creative and interactive website designed using HTML, CSS, and JavaScript. It features stunning animations powered by GSAP (GreenSock Animation Platform) to bring life to the navbar, body, and various other elements on the page. The site showcases a gold-themed design that is both visually captivating and functional.
 
 ## Preview
 
